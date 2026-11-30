@@ -1,52 +1,85 @@
-<h1 align="center">Hi 👋, I'm Chia-Chun, Chang</h1>
 
-<h3 align="center">Rookie in deep learning and computer vision</h3>
+<h1 align="center">Hi, I'm Chia-Chun Chang 👋</h1>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=p513817&label=Profile%20views&color=0e75b6&style=flat" alt="p513817" /> </p>
-
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=p513817" alt="p513817" /></a> </p> -->
-
-
----
-
-- 🌱 I’m currently learning **Deep Learning, Machine Learning, Computer Vision**
-
-- 👨‍💻 All of my projects are available at [**Github**](https://github.com/p513817)
-
-- 📝 I regularly write articles on [**Medium**](https://@chiachun0818.medium.com/)
-
-- 📫 How to reach me **p513817@gmail.com**
-
-- 📄 Know about my experiences [**Resume**](./MyProfile.md)
-
----
-
-
-### Currented Blogs Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [透過 NVIDIA Container Toolkit 建立高自由度的 GPU 開發環境](https://chiachun0818.medium.com/%E9%80%8F%E9%81%8E-nvidia-container-toolkit-%E5%BB%BA%E7%AB%8B%E9%AB%98%E8%87%AA%E7%94%B1%E5%BA%A6%E7%9A%84-gpu-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83-e53421437eac?source=rss-4b815605d122------2)
-- [Ubuntu 安裝 CUDA + CuDNN 最簡單、穩定的方式](https://medium.com/chiachun0818/ubuntu-%E5%AE%89%E8%A3%9D-cuda-cudnn-%E6%9C%80%E7%B0%A1%E5%96%AE-%E7%A9%A9%E5%AE%9A%E7%9A%84%E6%96%B9%E5%BC%8F-91be6588568f?source=rss-4b815605d122------2)
-- [Jetson Nano 重新編譯 OpenCV + CUDA](https://chiachun0818.medium.com/jetson-nano-%E9%87%8D%E6%96%B0%E7%B7%A8%E8%AD%AF-opencv-cuda-a65daf5988ab?source=rss-4b815605d122------2)
-- [Jetson Nano 運行手部辨識範例TRT_POSE_HAND 與其它應用](https://chiachun0818.medium.com/jetson-nano-%E9%81%8B%E8%A1%8C%E6%89%8B%E9%83%A8%E8%BE%A8%E8%AD%98%E7%AF%84%E4%BE%8Btrt-pose-hand-%E8%88%87%E5%85%B6%E5%AE%83%E6%87%89%E7%94%A8-db71d3c73680?source=rss-4b815605d122------2)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/chia-chun-chang-7b2135141" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="chia-chun chang" height="30" width="40" /></a>
-<a href="https://fb.com/chiachun0818" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="張嘉鈞" height="30" width="40" /></a>
-<a href="https://instagram.com/chiachun_0818" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="chiachun_0818" height="30" width="40" /></a>
-<a href="https://medium.com/@chiachun0818" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@chiachun0818" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/p513817" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/leetcode.svg" alt="p513817" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1500&color=0891B2&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer+%40+ASUS;Edge+AI+%26+Embedded+Systems;Building+AI+Beyond+the+Model." alt="Typing SVG"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/mathworks.svg" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/chia-chun-chang-7b2135141">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://medium.com/@chiachun0818">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"/>
+  </a>
+  <a href="https://www.cake.me/pdf/s---ljTK_vnezFPR0q74jBpbw--/ZEaYaL.pdf">
+    <img src="https://img.shields.io/badge/Resume-0891B2?style=flat-square&logo=readme&logoColor=white" alt="Resume"/>
+  </a>
+  <a href="mailto:p513817@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=p513817&label=Views&color=0891b2&style=flat-square" alt="Profile Views"/>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=p513817&show_icons=true&locale=en&layout=compact" alt="p513817" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=p513817&show_icons=true&locale=en" alt="p513817" /></p>
+Senior Software Engineer at **ASUS**, focusing on AI inference
+optimization, hardware acceleration, and embedded AI systems.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=p513817&" alt="p513817" /></p>
+- ⚡ **AI Inference** — TensorRT, OpenVINO, PyTorch, ONNX Runtime
+- 🔬 **Edge AI** — Model porting, quantization, Qualcomm QNN, Ambarella CVflow
+- 🛠️ **Embedded Systems** — Linux, BSP integration, SoC architecture
+- 🏐 **Beyond Code** — Volleyball, badminton, and fitness
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,bash,pytorch,opencv,linux,docker,cmake,git,githubactions,vscode&perline=12" alt="Tech Stack"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT"/>
+  <img src="https://img.shields.io/badge/OpenVINO-0071C5?style=flat-square&logo=intel&logoColor=white" alt="OpenVINO"/>
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+  <img src="https://img.shields.io/badge/Qualcomm_QNN-3253DC?style=flat-square" alt="Qualcomm QNN"/>
+  <img src="https://img.shields.io/badge/Ambarella_CVflow-0891B2?style=flat-square" alt="Ambarella CVflow"/>
+  <img src="https://img.shields.io/badge/Buildroot-475569?style=flat-square" alt="Buildroot"/>
+  <img src="https://img.shields.io/badge/Yocto-475569?style=flat-square" alt="Yocto"/>
+</p>
+
+## 📝 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+[More on Medium →](https://medium.com/@chiachun0818)
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=p513817&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=p513817&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
+
+</div>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/p513817/p513817/output/pacman-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/p513817/p513817/output/pacman-contribution-graph.svg">
+    <img
+      alt="Pac-Man contribution graph"
+      src="https://raw.githubusercontent.com/p513817/p513817/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <i>Building AI beyond the model.</i>
+</p>
